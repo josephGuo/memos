@@ -4,21 +4,13 @@
     "github-repository": "GitHub Repo",
     "official-website": "Uradna stran",
     "api-docs": "API Dokumenti",
-    "api-docs-note": "Referenca za REST in gRPC",
-    "build": "Gradnja",
     "demo": "Demo",
     "description": "Memos je odprtokodna aplikacija za zapiske, ki jo lahko gostite na lastnem strežniku. Vsakodnevne misli združuje na osebni časovnici. Podatki ostanejo vaši in sami se odločite, kaj boste obdržali zase in kaj boste delili z drugimi.",
-    "distribution": "Distribucija",
-    "documents-note": "Uvajanje, konfiguriranje in uporaba Memos",
-    "github-repository-note": "Izvorna koda, težave in izdaje",
-    "official-website-note": "Domača stran projekta",
     "powered-by": "Poganja Memos",
     "project": "Projekt",
     "project-links": "Povezave do projektov",
     "sponsor": "Podprite Memos",
-    "sponsor-note": "Podprite projekt na GitHubu",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "Prijave ni bilo mogoče dokončati",
@@ -395,11 +387,23 @@
     "keep-on-device": "Branje brez povezave",
     "keep-on-device-description": "Memo, ki jih odprete, ohrani v tej napravi, da jih lahko berete brez povezave. Z izklopom se ta kopija izbriše.",
     "needs-https": "Potrebuje HTTPS",
+    "draft-incomplete": "Del osnutka se lahko izgubi. Shranite ga, preden zapustite stran.",
     "draft-changed": "Ta Memo se je spremenil, odkar ste začeli ta osnutek.",
     "keep-draft": "Ohrani moj osnutek",
     "use-current": "Uporabi trenutni Memo"
   },
   "memo": {
+    "batch": {
+      "select": "Izberi",
+      "selected": "Izbrano: {{count}}",
+      "select-loaded": "Izberi vse naložene",
+      "clear": "Prekliči izbor",
+      "delete": "Izbrišem izbrane Memos ({{count}})?",
+      "delete-description": "Odstranjene bodo tudi njihove priloge, povezave in sklici. Tega dejanja ni mogoče razveljaviti.",
+      "deleted": "Izbrisano",
+      "failed": "Ni uspelo: {{count}}",
+      "undo": "Razveljavi"
+    },
     "no-memos-yet": "Še ni Memo",
     "no-matching-memos": "Ni ustreznih Memo",
     "clear-filters": "Počisti filtre",
@@ -1496,7 +1500,6 @@
     "start": "Začnite pisati",
     "page-of": "Stran {{current}} od {{total}}",
     "reopen": "Uvodni vodnik",
-    "reopen-note": "Štirje zasloni, ki jih nov račun vidi najprej.",
     "sample": {
       "today": "Danes, 10:42",
       "today-early": "Danes, 9:18",

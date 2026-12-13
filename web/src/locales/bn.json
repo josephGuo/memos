@@ -24,24 +24,16 @@
   },
   "about": {
     "api-docs": "API ডকস",
-    "api-docs-note": "REST ও gRPC রেফারেন্স",
-    "build": "বিল্ড",
     "demo": "ডেমো",
     "description": "Memos একটি ওপেন-সোর্স, সেলফ-হোস্টেড নোট নেওয়ার অ্যাপ, যা আপনার প্রতিদিনের ভাবনাগুলোকে একটি ব্যক্তিগত টাইমলাইনে একত্র করে। আপনার ডেটা আপনারই থাকে, আর কী ব্যক্তিগত রাখবেন বা শেয়ার করবেন, তা আপনিই ঠিক করেন।",
-    "distribution": "ডিস্ট্রিবিউশন",
     "documents": "ডকুমেন্টেশন",
-    "documents-note": "Memos ডিপ্লয়, কনফিগার ও ব্যবহারের নির্দেশিকা",
     "github-repository": "GitHub রিপো",
-    "github-repository-note": "সোর্স কোড, ইস্যু ও রিলিজ",
     "official-website": "অফিশিয়াল ওয়েবসাইট",
-    "official-website-note": "প্রজেক্টের হোমপেজ",
     "powered-by": "Memos দ্বারা চালিত",
     "project": "প্রজেক্ট",
     "project-links": "প্রজেক্টের লিংক",
     "sponsor": "Memos-কে স্পনসর করুন",
-    "sponsor-note": "GitHub-এ প্রজেক্টটিকে সমর্থন করুন",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "admin-sign-in": "প্রশাসক সাইন-ইন",
@@ -497,11 +489,23 @@
     "keep-on-device": "অফলাইনে পড়া",
     "keep-on-device-description": "আপনি যে Memoগুলো খোলেন সেগুলো এই ডিভাইসে রাখে, যাতে সংযোগ ছাড়াই পড়তে পারেন। এটি বন্ধ করলে সেই কপি মুছে যায়।",
     "needs-https": "HTTPS প্রয়োজন",
+    "draft-incomplete": "খসড়াটি পুরোপুরি পুনরুদ্ধার নাও হতে পারে। পৃষ্ঠা ছাড়ার আগে সংরক্ষণ করুন।",
     "draft-changed": "আপনি এই খসড়া শুরু করার পর Memo-টি পরিবর্তিত হয়েছে।",
     "keep-draft": "আমার খসড়া রাখুন",
     "use-current": "বর্তমান Memo ব্যবহার করুন"
   },
   "memo": {
+    "batch": {
+      "select": "নির্বাচন করুন",
+      "selected": "নির্বাচিত: {{count}}",
+      "select-loaded": "লোড হওয়া সব নির্বাচন করুন",
+      "clear": "নির্বাচন বাতিল করুন",
+      "delete": "নির্বাচিত Memos ({{count}}) মুছবেন?",
+      "delete-description": "এগুলোর সংযুক্তি, লিংক ও রেফারেন্সও মুছে যাবে। এই কাজটি ফিরিয়ে নেওয়া যাবে না।",
+      "deleted": "মুছে ফেলা হয়েছে",
+      "failed": "ব্যর্থ: {{count}}",
+      "undo": "পূর্বাবস্থায় ফেরান"
+    },
     "no-memos-yet": "এখনও কোনো Memo নেই",
     "no-matching-memos": "মিলছে এমন কোনো Memo নেই",
     "clear-filters": "ফিল্টার মুছুন",
@@ -1488,7 +1492,6 @@
     "start": "লেখা শুরু করুন",
     "page-of": "পেজ {{current}} / {{total}}",
     "reopen": "স্বাগতম গাইড",
-    "reopen-note": "নতুন অ্যাকাউন্ট প্রথমে যে চারটি স্ক্রিন দেখে।",
     "sample": {
       "today": "আজ, 10:42",
       "today-early": "আজ, 9:18",

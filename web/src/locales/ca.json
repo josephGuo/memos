@@ -4,21 +4,13 @@
     "github-repository": "Repositori GitHub",
     "official-website": "Lloc web oficial",
     "api-docs": "API Documentació",
-    "api-docs-note": "Referència REST i gRPC",
-    "build": "Compilació",
     "demo": "Demostració",
     "description": "Memos és una aplicació de codi obert per prendre notes que podeu allotjar al vostre servidor. Aplega els pensaments de cada dia en una cronologia personal. Les dades són vostres i decidiu què voleu mantenir en privat i què voleu compartir.",
-    "distribution": "Distribució",
-    "documents-note": "Implementa, configura i utilitza Memos",
-    "github-repository-note": "Codi font, incidències i versions",
-    "official-website-note": "La pàgina d'inici del projecte",
     "powered-by": "Amb tecnologia de Memos",
     "project": "Projecte",
     "project-links": "Enllaços del projecte",
     "sponsor": "Patrocina Memos",
-    "sponsor-note": "Dona suport al projecte a GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "No s'ha pogut completar l'inici de sessió",
@@ -395,11 +387,23 @@
     "keep-on-device": "Lectura sense connexió",
     "keep-on-device-description": "Conserva en aquest dispositiu els Memos que obriu perquè les pugueu llegir sense connexió. Si ho desactiveu, se suprimeix aquesta còpia.",
     "needs-https": "Cal HTTPS",
+    "draft-incomplete": "És possible que no es recuperi tot l'esborrany. Desa'l abans de sortir de la pàgina.",
     "draft-changed": "Aquest Memo ha canviat des que vau començar aquest esborrany.",
     "keep-draft": "Conserva el meu esborrany",
     "use-current": "Usa el Memo actual"
   },
   "memo": {
+    "batch": {
+      "select": "Selecciona",
+      "selected": "Selecció: {{count}}",
+      "select-loaded": "Selecciona tots els carregats",
+      "clear": "Neteja la selecció",
+      "delete": "Vols suprimir els Memos seleccionats ({{count}})?",
+      "delete-description": "També se'n suprimiran els fitxers adjunts, els enllaços i les referències. No es pot desfer aquesta acció.",
+      "deleted": "S'han suprimit",
+      "failed": "Errors: {{count}}",
+      "undo": "Desfés"
+    },
     "no-memos-yet": "Encara no hi ha Memos",
     "no-matching-memos": "No hi ha Memos coincidents",
     "clear-filters": "Esborra els filtres",
@@ -1492,7 +1496,6 @@
     "start": "Comença a escriure",
     "page-of": "Pàgina {{current}} de {{total}}",
     "reopen": "Guia de benvinguda",
-    "reopen-note": "Les quatre pantalles que un compte nou veu primer.",
     "sample": {
       "today": "Avui, 10:42",
       "today-early": "Avui, 9:18",

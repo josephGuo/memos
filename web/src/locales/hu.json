@@ -4,21 +4,13 @@
     "github-repository": "GitHub repó",
     "official-website": "Hivatalos weboldal",
     "api-docs": "API Dokumentációk",
-    "api-docs-note": "REST és gRPC referencia",
-    "build": "Build",
     "demo": "Demó",
     "description": "A Memos egy saját szerveren futtatható, nyílt forráskódú jegyzetelő alkalmazás. Személyes idővonalon gyűjti össze mindennapi gondolataidat. Az adataid a tieid maradnak, és te döntöd el, mit tartasz meg magadnak, és mit osztasz meg másokkal.",
-    "distribution": "Terjesztés",
-    "documents-note": "Telepítés, konfigurálás és használat Memos",
-    "github-repository-note": "Forráskód, problémák és kiadások",
-    "official-website-note": "A projekt honlapja",
     "powered-by": "A Memos működteti",
     "project": "Projekt",
     "project-links": "Projekt linkek",
     "sponsor": "A Memos támogatása",
-    "sponsor-note": "Támogasd a projektet a GitHubon",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "A bejelentkezést nem sikerült befejezni",
@@ -395,11 +387,23 @@
     "keep-on-device": "Offline olvasás",
     "keep-on-device-description": "Megtartja ezen az eszközön a megnyitott Memo, hogy kapcsolat nélkül is olvashasd őket. Kikapcsoláskor ez a másolat törlődik.",
     "needs-https": "HTTPS szükséges",
+    "draft-incomplete": "A piszkozat egy része elveszhet. Mentsd el, mielőtt elhagyod az oldalt.",
     "draft-changed": "Ez a Memo megváltozott, mióta elkezdted ezt a piszkozatot.",
     "keep-draft": "Piszkozatom megtartása",
     "use-current": "Jelenlegi Memo használata"
   },
   "memo": {
+    "batch": {
+      "select": "Kijelölés",
+      "selected": "Kijelölve: {{count}}",
+      "select-loaded": "Összes betöltött kijelölése",
+      "clear": "Kijelölés megszüntetése",
+      "delete": "Törlöd a kijelölt Memo-bejegyzéseket ({{count}})?",
+      "delete-description": "A mellékleteik, hivatkozásaik és utalásaik is törlődnek. A művelet nem vonható vissza.",
+      "deleted": "Törölve",
+      "failed": "Sikertelen: {{count}}",
+      "undo": "Visszavonás"
+    },
     "no-memos-yet": "Még nincsenek Memo",
     "no-matching-memos": "Nincsenek egyező Memo",
     "clear-filters": "Szűrők törlése",
@@ -1488,7 +1492,6 @@
     "start": "Írás megkezdése",
     "page-of": "{{current}}. oldal, összesen {{total}}",
     "reopen": "Üdvözlő útmutató",
-    "reopen-note": "A négy képernyő, amelyet egy új fiók először lát.",
     "sample": {
       "today": "Ma, 10:42",
       "today-early": "Ma, 9:18",

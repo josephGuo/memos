@@ -4,21 +4,13 @@
     "github-repository": "Repositori GitHub",
     "official-website": "Situs Web Resmi",
     "api-docs": "Dokumen API",
-    "api-docs-note": "Referensi REST dan gRPC",
-    "build": "Build",
     "demo": "Demo",
     "description": "Memos adalah aplikasi pencatat sumber terbuka yang dapat Anda jalankan di server sendiri. Memos merangkum gagasan sehari-hari Anda dalam linimasa pribadi. Data tetap milik Anda. Anda yang menentukan apa yang tetap pribadi dan apa yang dibagikan.",
-    "distribution": "Distribusi",
-    "documents-note": "Deploy, konfigurasi, dan penggunaan Memos",
-    "github-repository-note": "Kode sumber, masalah, dan rilis",
-    "official-website-note": "Beranda proyek",
     "powered-by": "Didukung oleh Memos",
     "project": "Proyek",
     "project-links": "Tautan proyek",
     "sponsor": "Sponsori Memos",
-    "sponsor-note": "Dukung proyek ini di GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "Tidak dapat menyelesaikan proses masuk",
@@ -357,6 +349,17 @@
     "empty-comment": "Komentar kosong"
   },
   "memo": {
+    "batch": {
+      "select": "Pilih",
+      "selected": "{{count}} dipilih",
+      "select-loaded": "Pilih semua yang dimuat",
+      "clear": "Hapus pilihan",
+      "delete": "Hapus Memo yang dipilih ({{count}})?",
+      "delete-description": "Lampiran, tautan, dan referensinya juga akan dihapus. Tindakan ini tidak dapat diurungkan.",
+      "deleted": "Dihapus",
+      "failed": "Gagal: {{count}}",
+      "undo": "Urungkan"
+    },
     "no-memos-yet": "Belum ada Memo",
     "no-matching-memos": "Tidak ada Memo yang cocok",
     "clear-filters": "Hapus filter",
@@ -1285,6 +1288,7 @@
     "keep-on-device": "Baca offline",
     "keep-on-device-description": "Menyimpan Memo yang Anda buka di perangkat ini agar dapat dibaca tanpa koneksi. Menonaktifkan ini akan menghapus salinan tersebut.",
     "needs-https": "Memerlukan HTTPS",
+    "draft-incomplete": "Sebagian draf mungkin hilang. Simpan sebelum meninggalkan halaman ini.",
     "draft-changed": "Memo ini berubah sejak Anda memulai draf ini.",
     "keep-draft": "Pertahankan draf saya",
     "use-current": "Gunakan Memo saat ini"
@@ -1488,7 +1492,6 @@
     "start": "Mulai menulis",
     "page-of": "Halaman {{current}} dari {{total}}",
     "reopen": "Panduan sambutan",
-    "reopen-note": "Empat layar yang pertama kali dilihat akun baru.",
     "sample": {
       "today": "Hari ini, 10:42",
       "today-early": "Hari ini, 9:18",

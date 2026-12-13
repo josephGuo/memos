@@ -1,24 +1,16 @@
 {
   "about": {
     "api-docs": "APIドキュメント",
-    "api-docs-note": "RESTとgRPCのリファレンス",
-    "build": "ビルド",
     "demo": "デモ",
     "description": "Memosは自分のサーバーで運用できるオープンソースのノートアプリです。日々の思いつきを自分だけのタイムラインにまとめられます。データはあなたのもので、何を非公開にし、何を共有するかも自分で決められます。",
-    "distribution": "ディストリビューション",
     "documents": "ドキュメント",
-    "documents-note": "Memosのデプロイ・設定・使い方",
     "github-repository": "GitHubリポジトリ",
-    "github-repository-note": "ソースコード・Issue・リリース",
     "official-website": "公式サイト",
-    "official-website-note": "プロジェクトのホームページ",
     "powered-by": "Memos を使用",
     "project": "プロジェクト",
     "project-links": "プロジェクトリンク",
     "sponsor": "Memos を支援",
-    "sponsor-note": "GitHubでプロジェクトを支援",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "admin-sign-in": "管理者サインイン",
@@ -395,11 +387,23 @@
     "keep-on-device": "オフライン閲覧",
     "keep-on-device-description": "開いたMemoをこのデバイスに保持し、接続がなくても読めるようにします。オフにすると、そのコピーは削除されます。",
     "needs-https": "HTTPS が必要です",
+    "draft-incomplete": "下書きの一部が失われる可能性があります。このページを離れる前に保存してください。",
     "draft-changed": "この下書きを始めた後に、このMemoが変更されました。",
     "keep-draft": "下書きを保持",
     "use-current": "現在のMemoを使用"
   },
   "memo": {
+    "batch": {
+      "select": "選択",
+      "selected": "{{count}}件選択中",
+      "select-loaded": "読み込み済みの項目をすべて選択",
+      "clear": "選択を解除",
+      "delete": "選択した{{count}}件のMemoを削除しますか？",
+      "delete-description": "添付ファイル、リンク、参照も削除されます。この操作は取り消せません。",
+      "deleted": "削除しました",
+      "failed": "{{count}}件失敗しました",
+      "undo": "元に戻す"
+    },
     "no-memos-yet": "まだMemoはありません",
     "no-matching-memos": "一致するMemoはありません",
     "clear-filters": "フィルターをクリア",
@@ -1488,7 +1492,6 @@
     "start": "書き始める",
     "page-of": "{{total}} ページ中 {{current}} ページ",
     "reopen": "ようこそガイド",
-    "reopen-note": "新しいアカウントが最初に見る 4 つの画面。",
     "sample": {
       "today": "今日 10:42",
       "today-early": "今日 9:18",

@@ -4,21 +4,13 @@
     "github-repository": "GitHub repository",
     "official-website": "Official website",
     "api-docs": "API docs",
-    "api-docs-note": "REST and gRPC reference",
-    "build": "Build",
     "demo": "Demo",
     "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-    "distribution": "Distribution",
-    "documents-note": "Deploy, configure, and use Memos",
-    "github-repository-note": "Source, issues, and releases",
-    "official-website-note": "The project homepage",
     "powered-by": "Powered by Memos",
     "project": "Project",
     "project-links": "Project links",
     "sponsor": "Sponsor Memos",
-    "sponsor-note": "Support the project on GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "Couldn't finish signing in",
@@ -395,11 +387,23 @@
     "keep-on-device": "Offline reading",
     "keep-on-device-description": "Keeps the memos you open on this device, so you can read them with no connection. Turning this off deletes that copy.",
     "needs-https": "Needs HTTPS",
+    "draft-incomplete": "Part of this draft may be lost. Save it before leaving this page.",
     "draft-changed": "This memo changed since you started this draft.",
     "keep-draft": "Keep my draft",
     "use-current": "Use the current memo"
   },
   "memo": {
+    "batch": {
+      "select": "Select",
+      "selected": "{{count}} selected",
+      "select-loaded": "Select all loaded",
+      "clear": "Clear selection",
+      "delete": "Delete selected memos ({{count}})?",
+      "delete-description": "This also removes their attachments, links, and references. This can't be undone.",
+      "deleted": "Deleted",
+      "failed": "{{count}} failed",
+      "undo": "Undo"
+    },
     "no-memos-yet": "No memos yet",
     "no-matching-memos": "No matching memos",
     "clear-filters": "Clear filters",
@@ -1488,7 +1492,6 @@
     "start": "Start writing",
     "page-of": "Page {{current}} of {{total}}",
     "reopen": "Welcome guide",
-    "reopen-note": "The four screens a new account sees first.",
     "sample": {
       "today": "Today, 10:42",
       "today-early": "Today, 9:18",

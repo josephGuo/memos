@@ -4,21 +4,13 @@
     "github-repository": "Repositorio GitHub",
     "official-website": "Sitio web oficial",
     "api-docs": "Documentación de API",
-    "api-docs-note": "Referencia de REST y gRPC",
-    "build": "Compilación",
     "demo": "Demostración",
     "description": "Memos es una aplicación de código abierto para tomar notas que puedes alojar en tu propio servidor. Reúne tus ideas del día a día en una cronología personal. Tus datos siguen siendo tuyos y tú decides qué mantener en privado y qué compartir.",
-    "distribution": "Distribución",
-    "documents-note": "Implementación, configuración y uso de Memos",
-    "github-repository-note": "Código fuente, incidencias y versiones",
-    "official-website-note": "Página principal del proyecto",
     "powered-by": "Desarrollado por Memos",
     "project": "Proyecto",
     "project-links": "Enlaces del proyecto",
     "sponsor": "Patrocinar Memos",
-    "sponsor-note": "Apoya el proyecto en GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "No se pudo completar el inicio de sesión",
@@ -395,11 +387,23 @@
     "keep-on-device": "Lectura sin conexión",
     "keep-on-device-description": "Conserva en este dispositivo los Memos que abres para que puedas leerlos sin conexión. Al desactivarlo se elimina esa copia.",
     "needs-https": "Necesita HTTPS",
+    "draft-incomplete": "Es posible que se pierda parte del borrador. Guárdalo antes de salir de la página.",
     "draft-changed": "Este Memo ha cambiado desde que empezaste este borrador.",
     "keep-draft": "Conservar mi borrador",
     "use-current": "Usar el Memo actual"
   },
   "memo": {
+    "batch": {
+      "select": "Seleccionar",
+      "selected": "Selección: {{count}}",
+      "select-loaded": "Seleccionar todos los cargados",
+      "clear": "Borrar selección",
+      "delete": "¿Eliminar los Memos seleccionados ({{count}})?",
+      "delete-description": "También se eliminarán sus archivos adjuntos, enlaces y referencias. Esta acción no se puede deshacer.",
+      "deleted": "Eliminados",
+      "failed": "Errores: {{count}}",
+      "undo": "Deshacer"
+    },
     "no-memos-yet": "Aún no hay Memos",
     "no-matching-memos": "No hay Memos coincidentes",
     "clear-filters": "Borrar filtros",
@@ -1492,7 +1496,6 @@
     "start": "Empezar a escribir",
     "page-of": "Página {{current}} de {{total}}",
     "reopen": "Guía de bienvenida",
-    "reopen-note": "Las cuatro pantallas que una cuenta nueva ve primero.",
     "sample": {
       "today": "Hoy, 10:42",
       "today-early": "Hoy, 9:18",

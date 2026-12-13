@@ -3,8 +3,10 @@ import { CircleAlertIcon, CloudOffIcon, CloudUploadIcon, PencilLineIcon, RotateC
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import OutboxDiscardDialog from "@/components/OutboxDiscardDialog";
+import { useMemoSelection } from "@/components/PagedMemoList/MemoSelectionContext";
 import RelativeTime from "@/components/RelativeTime";
 import { useNewMemo } from "@/contexts/NewMemoContext";
+import { useSpaceByName } from "@/contexts/SpaceContext";
 import { useOutboxActions, useShowsAsWaiting } from "@/hooks/useOutbox";
 import { useReachability } from "@/hooks/useReachability";
 import i18n from "@/i18n";
@@ -98,8 +100,15 @@ const MemoHeader: React.FC<MemoHeaderProps> = ({ cardRef, timeDisplay = "relativ
 const SavedActions = ({ cardRef, showVisibility }: Pick<MemoHeaderProps, "cardRef" | "showVisibility">) => {
   const t = useTranslate();
   const { memo, currentUser, isArchived, parentPage, readonly, openEditor } = useMemoViewContext();
+  const selection = useMemoSelection();
   const visibilityOption = getVisibilityOption(memo.visibility);
+  const spaceTitle = useSpaceByName(memo.space)?.title.trim();
   const unreachable = useReachability() === "unreachable";
+
+  const showAudience = showVisibility && memo.visibility !== Visibility.PRIVATE;
+  if (selection?.selecting) {
+    return showAudience ? <VisibilityIcon visibility={memo.visibility} className="me-8 text-mu-text-secondary" /> : null;
+  }
 
   return (
     <div data-slot="memo-header-actions" className="flex shrink-0 select-none flex-row items-center justify-end gap-1">
@@ -112,7 +121,7 @@ const SavedActions = ({ cardRef, showVisibility }: Pick<MemoHeaderProps, "cardRe
         </span>
       )}
 
-      {showVisibility && memo.visibility !== Visibility.PRIVATE && (
+      {showAudience && (
         // The audience is information, not an action: a hover card that a click or tap also opens.
         <Popover.Root>
           <Popover.Trigger
@@ -126,13 +135,22 @@ const SavedActions = ({ cardRef, showVisibility }: Pick<MemoHeaderProps, "cardRe
           {visibilityOption && (
             <Popover.Popup align="end" variant="list" className="w-56">
               <Popover.Title>{t(visibilityOption.labelKey)}</Popover.Title>
-              <Popover.Description>{t(visibilityOption.descriptionKey)}</Popover.Description>
+              {(!visibilityOption.requiresSpace || spaceTitle) && (
+                <Popover.Description>{t(visibilityOption.descriptionKey, { space: spaceTitle })}</Popover.Description>
+              )}
             </Popover.Popup>
           )}
         </Popover.Root>
       )}
 
-      <MemoActionMenu cardRef={cardRef} memo={memo} parentPage={parentPage} readonly={readonly} onEdit={openEditor} />
+      <MemoActionMenu
+        cardRef={cardRef}
+        memo={memo}
+        parentPage={parentPage}
+        readonly={readonly}
+        onEdit={openEditor}
+        onSelect={!selection?.busy && selection?.eligible.has(memo.name) ? () => selection.toggle(memo.name) : undefined}
+      />
     </div>
   );
 };

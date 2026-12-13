@@ -4,21 +4,13 @@
     "github-repository": "GitHub Repo",
     "official-website": "Offizielle Webseite",
     "api-docs": "API-Dokumentation",
-    "api-docs-note": "REST- und gRPC-Referenz",
-    "build": "Build",
     "demo": "Demo",
     "description": "Memos ist eine Open-Source-App für Notizen, die Sie auf Ihrem eigenen Server betreiben können. Sie sammelt Ihre Gedanken aus dem Alltag auf einer persönlichen Zeitleiste. Ihre Daten gehören Ihnen. Sie entscheiden, was privat bleibt und was Sie teilen.",
-    "distribution": "Verteilung",
-    "documents-note": "Bereitstellen, Konfigurieren und Verwenden von Memos",
-    "github-repository-note": "Quellcode, Probleme und Releases",
-    "official-website-note": "Die Projekt-Homepage",
     "powered-by": "Unterstützt von Memos",
     "project": "Projekt",
     "project-links": "Projektlinks",
     "sponsor": "Memos unterstützen",
-    "sponsor-note": "Unterstütze das Projekt auf GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "Anmeldung konnte nicht abgeschlossen werden",
@@ -395,11 +387,23 @@
     "keep-on-device": "Offline-Lesen",
     "keep-on-device-description": "Speichert eine Kopie der geöffneten Memos auf diesem Gerät, damit Sie sie offline lesen können. Beim Deaktivieren wird diese Kopie gelöscht.",
     "needs-https": "Benötigt HTTPS",
+    "draft-incomplete": "Der Entwurf lässt sich möglicherweise nicht vollständig wiederherstellen. Speichere ihn, bevor du die Seite verlässt.",
     "draft-changed": "Dieses Memo hat sich geändert, seit Sie mit dem Entwurf begonnen haben.",
     "keep-draft": "Meinen Entwurf behalten",
     "use-current": "Aktuelles Memo verwenden"
   },
   "memo": {
+    "batch": {
+      "select": "Auswählen",
+      "selected": "{{count}} ausgewählt",
+      "select-loaded": "Alle geladenen auswählen",
+      "clear": "Auswahl aufheben",
+      "delete": "Ausgewählte Memos löschen ({{count}})?",
+      "delete-description": "Auch ihre Anhänge, Links und Verweise werden entfernt. Das kann nicht rückgängig gemacht werden.",
+      "deleted": "Gelöscht",
+      "failed": "Fehlgeschlagen: {{count}}",
+      "undo": "Rückgängig"
+    },
     "no-memos-yet": "Noch keine Memos",
     "no-matching-memos": "Keine passenden Memos",
     "clear-filters": "Filter löschen",
@@ -1488,7 +1492,6 @@
     "start": "Schreiben beginnen",
     "page-of": "Seite {{current}} von {{total}}",
     "reopen": "Einführung",
-    "reopen-note": "Die vier Bildschirme, die ein neues Konto zuerst sieht.",
     "sample": {
       "today": "Heute, 10:42",
       "today-early": "Heute, 9:18",

@@ -1,24 +1,16 @@
 {
   "about": {
     "api-docs": "API 文件",
-    "api-docs-note": "REST 與 gRPC 參考",
-    "build": "建置資訊",
     "demo": "示範",
     "description": "Memos 是一款開放原始碼、可自行架設的筆記應用程式，用時間軸串起你的日常想法。資料由你掌握，要保留哪些內容、分享哪些內容，都由你決定。",
-    "distribution": "發行版本",
     "documents": "文件",
-    "documents-note": "部署、設定及使用 Memos",
     "github-repository": "GitHub 儲存庫",
-    "github-repository-note": "原始碼、問題與版本發佈",
     "official-website": "官方網站",
-    "official-website-note": "專案首頁",
     "powered-by": "由 Memos 提供支援",
     "project": "專案",
     "project-links": "專案連結",
     "sponsor": "贊助 Memos",
-    "sponsor-note": "在 GitHub 上支持專案",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "admin-sign-in": "管理員登入",
@@ -474,11 +466,23 @@
     "keep-on-device": "離線閱讀",
     "keep-on-device-description": "在此裝置上保留你開啟過的 Memo，以便在沒有網路連線時閱讀。關閉後會刪除該副本。",
     "needs-https": "需要 HTTPS",
+    "draft-incomplete": "草稿可能無法完整復原，請在離開此頁面前儲存。",
     "draft-changed": "自你開始編輯這份草稿以來，這則 Memo 已有變更。",
     "keep-draft": "保留我的草稿",
     "use-current": "使用目前的 Memo"
   },
   "memo": {
+    "batch": {
+      "select": "選取",
+      "selected": "已選 {{count}} 則",
+      "select-loaded": "全選已載入的 Memo",
+      "clear": "取消全選",
+      "delete": "刪除選取的 {{count}} 則 Memo？",
+      "delete-description": "相關附件、連結和引用也會一併移除。此操作無法復原。",
+      "deleted": "已刪除",
+      "failed": "{{count}} 則操作失敗",
+      "undo": "復原"
+    },
     "no-memos-yet": "還沒有 Memo",
     "no-matching-memos": "沒有符合的 Memo",
     "clear-filters": "清除篩選條件",
@@ -1488,7 +1492,6 @@
     "start": "開始寫作",
     "page-of": "第 {{current}} 頁，共 {{total}} 頁",
     "reopen": "歡迎指南",
-    "reopen-note": "新帳號最先看到的四個畫面。",
     "sample": {
       "today": "今天 10:42",
       "today-early": "今天 9:18",

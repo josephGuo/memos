@@ -1,24 +1,16 @@
 {
   "about": {
     "api-docs": "תיעוד API",
-    "api-docs-note": "עיון ב־REST וב־gRPC",
-    "build": "פרטי הבנייה",
     "demo": "הדגמה",
     "description": "Memos היא אפליקציה בקוד פתוח לכתיבת הערות שאפשר לארח בשרת משלך. היא מרכזת את המחשבות שלך מדי יום בציר זמן אישי. הנתונים נשארים שלך, והבחירה מה לשמור בפרטיות ומה לשתף היא שלך.",
-    "distribution": "הפצה",
     "documents": "מסמכים",
-    "documents-note": "פריסה, הגדרה ושימוש ב־Memos",
     "github-repository": "מאגר GitHub",
-    "github-repository-note": "קוד המקור, בעיות וגרסאות",
     "official-website": "האתר הרשמי",
-    "official-website-note": "דף הבית של הפרויקט",
     "powered-by": "מופעל על ידי Memos",
     "project": "פרויקט",
     "project-links": "קישורי הפרויקט",
     "sponsor": "תמיכה כספית ב-Memos",
-    "sponsor-note": "תמיכה בפרויקט ב-GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "admin-sign-in": "התחברות מנהל",
@@ -466,11 +458,23 @@
     "keep-on-device": "קריאה במצב לא מקוון",
     "keep-on-device-description": "שומר במכשיר זה את ה־Memo שפתחת, כדי שאפשר יהיה לקרוא אותם ללא חיבור. כיבוי האפשרות מוחק את העותק הזה.",
     "needs-https": "נדרש HTTPS",
+    "draft-incomplete": "חלק מהטיוטה עלול ללכת לאיבוד. יש לשמור אותה לפני היציאה מהדף.",
     "draft-changed": "ה־Memo השתנה מאז שהתחלת את הטיוטה הזו.",
     "keep-draft": "שמירת הטיוטה שלי",
     "use-current": "שימוש ב־Memo הנוכחי"
   },
   "memo": {
+    "batch": {
+      "select": "בחירה",
+      "selected": "נבחרו: {{count}}",
+      "select-loaded": "בחירת כל מה שנטען",
+      "clear": "ניקוי הבחירה",
+      "delete": "למחוק את ה־Memos שנבחרו ({{count}})?",
+      "delete-description": "גם הקבצים המצורפים, הקישורים וההפניות שלהם יוסרו. לא ניתן לבטל פעולה זו.",
+      "deleted": "נמחקו",
+      "failed": "נכשלו: {{count}}",
+      "undo": "ביטול פעולה"
+    },
     "no-memos-yet": "אין Memo עדיין",
     "no-matching-memos": "אין Memo תואמים",
     "clear-filters": "נקה מסננים",
@@ -1492,7 +1496,6 @@
     "start": "התחלת כתיבה",
     "page-of": "עמוד {{current}} מתוך {{total}}",
     "reopen": "מדריך פתיחה",
-    "reopen-note": "ארבעת המסכים שחשבון חדש רואה תחילה.",
     "sample": {
       "today": "היום, 10:42",
       "today-early": "היום, 9:18",

@@ -4,21 +4,13 @@
     "github-repository": "Repositorio GitHub",
     "official-website": "Páxina web oficial",
     "api-docs": "API Documentos",
-    "api-docs-note": "Referencia de REST e gRPC",
-    "build": "Compilación",
     "demo": "Demostración",
     "description": "Memos é unha aplicación de código aberto para tomar notas que podes aloxar no teu propio servidor. Reúne os teus pensamentos do día a día nunha cronoloxía persoal. Os datos seguen a ser teus e ti decides que manter en privado e que compartir.",
-    "distribution": "Distribución",
-    "documents-note": "Implementar, configurar e usar Memos",
-    "github-repository-note": "Código fonte, problemas e versións",
-    "official-website-note": "A páxina de inicio do proxecto",
     "powered-by": "Desenvolvido por Memos",
     "project": "Proxecto",
     "project-links": "Ligazóns do proxecto",
     "sponsor": "Patrocinar Memos",
-    "sponsor-note": "Apoia o proxecto en GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "Non se puido completar o inicio de sesión",
@@ -395,11 +387,23 @@
     "keep-on-device": "Lectura sen conexión",
     "keep-on-device-description": "Conserva neste dispositivo os Memos que abres para que os poidas ler sen conexión. Ao desactivalo elimínase esa copia.",
     "needs-https": "Precisa HTTPS",
+    "draft-incomplete": "Pode perderse parte do borrador. Gárdao antes de saír da páxina.",
     "draft-changed": "Este Memo cambiou desde que comezaches este borrador.",
     "keep-draft": "Conservar o meu borrador",
     "use-current": "Usar o Memo actual"
   },
   "memo": {
+    "batch": {
+      "select": "Seleccionar",
+      "selected": "Selección: {{count}}",
+      "select-loaded": "Seleccionar todos os cargados",
+      "clear": "Limpar a selección",
+      "delete": "Queres eliminar os Memos seleccionados ({{count}})?",
+      "delete-description": "Tamén se eliminarán os seus anexos, ligazóns e referencias. Esta acción non se pode desfacer.",
+      "deleted": "Eliminados",
+      "failed": "Erros: {{count}}",
+      "undo": "Desfacer"
+    },
     "no-memos-yet": "Aínda non hai Memos",
     "no-matching-memos": "Non hai Memos coincidentes",
     "clear-filters": "Borrar filtros",
@@ -1488,7 +1492,6 @@
     "start": "Comezar a escribir",
     "page-of": "Páxina {{current}} de {{total}}",
     "reopen": "Guía de benvida",
-    "reopen-note": "As catro pantallas que unha conta nova ve primeiro.",
     "sample": {
       "today": "Hoxe, 10:42",
       "today-early": "Hoxe, 9:18",

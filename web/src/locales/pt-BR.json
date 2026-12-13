@@ -4,21 +4,13 @@
     "github-repository": "Repositório do GitHub",
     "official-website": "Site Oficial",
     "api-docs": "Documentação do API",
-    "api-docs-note": "Referência REST e gRPC",
-    "build": "Compilação",
     "demo": "Demonstração",
     "description": "O Memos é um aplicativo de código aberto para fazer anotações que você pode hospedar no seu próprio servidor. Ele reúne suas ideias do dia a dia em uma linha do tempo pessoal. Seus dados continuam sendo seus e você decide o que manter em sigilo e o que compartilhar.",
-    "distribution": "Distribuição",
-    "documents-note": "Implantação, configuração e uso do Memos",
-    "github-repository-note": "Código-fonte, problemas e versões",
-    "official-website-note": "Página inicial do projeto",
     "powered-by": "Desenvolvido por Memos",
     "project": "Projeto",
     "project-links": "Links do projeto",
     "sponsor": "Patrocine o Memos",
-    "sponsor-note": "Apoie o projeto no GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "Não foi possível concluir o login",
@@ -357,6 +349,17 @@
     "empty-comment": "Comentário vazio"
   },
   "memo": {
+    "batch": {
+      "select": "Selecionar",
+      "selected": "Seleção: {{count}}",
+      "select-loaded": "Selecionar todos os carregados",
+      "clear": "Limpar seleção",
+      "delete": "Excluir os Memos selecionados ({{count}})?",
+      "delete-description": "Os anexos, links e referências também serão removidos. Esta ação não pode ser desfeita.",
+      "deleted": "Excluídos",
+      "failed": "Falhas: {{count}}",
+      "undo": "Desfazer"
+    },
     "no-memos-yet": "Nenhum Memo ainda",
     "no-matching-memos": "Nenhum Memo correspondente",
     "clear-filters": "Limpar filtros",
@@ -1288,6 +1291,7 @@
     "keep-on-device": "Leitura offline",
     "keep-on-device-description": "Mantém neste dispositivo os Memos que você abre, para que possa lê-los sem conexão. Desativar isso exclui essa cópia.",
     "needs-https": "Requer HTTPS",
+    "draft-incomplete": "Parte do rascunho pode ser perdida. Salve-o antes de sair desta página.",
     "draft-changed": "Este Memo mudou desde que você começou este rascunho.",
     "keep-draft": "Manter meu rascunho",
     "use-current": "Usar o Memo atual"
@@ -1492,7 +1496,6 @@
     "start": "Começar a escrever",
     "page-of": "Página {{current}} de {{total}}",
     "reopen": "Guia de boas-vindas",
-    "reopen-note": "As quatro telas que uma conta nova vê primeiro.",
     "sample": {
       "today": "Hoje, 10:42",
       "today-early": "Hoje, 9:18",

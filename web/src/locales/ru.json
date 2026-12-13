@@ -4,21 +4,13 @@
     "github-repository": "Репозиторий GitHub",
     "official-website": "Официальный сайт",
     "api-docs": "Документация API",
-    "api-docs-note": "Справочник по REST и gRPC",
-    "build": "Сборка",
     "demo": "Демо",
     "description": "Memos — приложение для заметок с открытым исходным кодом, которое можно запустить на своём сервере. Оно собирает ваши повседневные мысли в личной ленте. Данные остаются у вас, и вы сами решаете, что оставить при себе, а чем поделиться.",
-    "distribution": "Дистрибутив",
-    "documents-note": "Развёртывание, настройка и использование Memos",
-    "github-repository-note": "Исходный код, задачи и выпуски",
-    "official-website-note": "Главная страница проекта",
     "powered-by": "Работает на базе Memos",
     "project": "Проект",
     "project-links": "Ссылки проекта",
     "sponsor": "Поддержать Memos",
-    "sponsor-note": "Поддержать проект на GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "Не удалось завершить вход",
@@ -395,11 +387,23 @@
     "keep-on-device": "Чтение офлайн",
     "keep-on-device-description": "Хранит открытые вами Memo на этом устройстве, чтобы их можно было читать без подключения. При отключении эта копия удаляется.",
     "needs-https": "Требуется HTTPS",
+    "draft-incomplete": "Часть черновика может потеряться. Сохраните его перед уходом со страницы.",
     "draft-changed": "Этот Memo изменился с тех пор, как вы начали этот черновик.",
     "keep-draft": "Оставить мой черновик",
     "use-current": "Использовать текущий Memo"
   },
   "memo": {
+    "batch": {
+      "select": "Выбрать",
+      "selected": "Выбрано: {{count}}",
+      "select-loaded": "Выбрать все загруженные",
+      "clear": "Снять выделение",
+      "delete": "Удалить выбранные Memos ({{count}})?",
+      "delete-description": "Их вложения, ссылки и упоминания тоже будут удалены. Это действие нельзя отменить.",
+      "deleted": "Удалено",
+      "failed": "Не удалось: {{count}}",
+      "undo": "Отменить"
+    },
     "no-memos-yet": "Memo пока нет",
     "no-matching-memos": "Нет подходящих Memo",
     "clear-filters": "Очистить фильтры",
@@ -1496,7 +1500,6 @@
     "start": "Начать писать",
     "page-of": "Страница {{current}} из {{total}}",
     "reopen": "Вводное руководство",
-    "reopen-note": "Четыре экрана, которые новая учётная запись видит первыми.",
     "sample": {
       "today": "Сегодня, 10:42",
       "today-early": "Сегодня, 9:18",

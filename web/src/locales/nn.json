@@ -1,24 +1,16 @@
 {
   "about": {
     "api-docs": "API-dokumentasjon",
-    "api-docs-note": "Referanse for REST og gRPC",
-    "build": "Bygg",
     "demo": "Demo",
     "description": "Memos er ein notatapp med open kjeldekode som du kan køyre på din eigen tenar. Appen samlar kvardagstankane dine på ei personleg tidslinje. Dataa er dine, og du avgjer sjølv kva du vil halde privat og kva du vil dele.",
-    "distribution": "Distribusjon",
     "documents": "Dokumentasjon",
-    "documents-note": "Set opp, tilpass og bruk Memos",
     "github-repository": "Kodelager på GitHub",
-    "github-repository-note": "Kjeldekode, saker og utgåver",
     "official-website": "Offisiell nettstad",
-    "official-website-note": "Heimesida til prosjektet",
     "powered-by": "Drive av Memos",
     "project": "Prosjekt",
     "project-links": "Prosjektlenkjer",
     "sponsor": "Støtt Memos",
-    "sponsor-note": "Støtt prosjektet på GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "attachment-details": {
     "actions": {
@@ -470,6 +462,7 @@
     "keep-on-device": "Fråkopla lesing",
     "keep-on-device-description": "Tek vare på Memo du opnar på denne eininga, slik at du kan lese dei utan tilkopling. Kopien vert sletta om du slår dette av.",
     "needs-https": "Krev HTTPS",
+    "draft-incomplete": "Delar av utkastet kan gå tapt. Lagre det før du forlèt sida.",
     "draft-changed": "Dette Memo er endra sidan du starta dette utkastet.",
     "keep-draft": "Behald utkastet mitt",
     "use-current": "Bruk det gjeldande Memo"
@@ -502,6 +495,17 @@
     "place-placeholder": "Vel eit punkt først."
   },
   "memo": {
+    "batch": {
+      "select": "Vel",
+      "selected": "{{count}} valde",
+      "select-loaded": "Vel alle innlasta",
+      "clear": "Fjern merking",
+      "delete": "Slette valde Memos ({{count}})?",
+      "delete-description": "Vedlegg, lenkjer og referansar blir òg fjerna. Dette kan ikkje angrast.",
+      "deleted": "Sletta",
+      "failed": "Mislukkast: {{count}}",
+      "undo": "Angre"
+    },
     "no-memos-yet": "Ingen Memo enno",
     "no-matching-memos": "Ingen Memo samsvarar",
     "clear-filters": "Tøm filter",
@@ -1488,7 +1492,6 @@
     "start": "Byrj å skrive",
     "page-of": "Side {{current}} av {{total}}",
     "reopen": "Velkomstguide",
-    "reopen-note": "Dei fire skjermbileta ein ny konto ser først.",
     "sample": {
       "today": "I dag, 10:42",
       "today-early": "I dag, 9:18",

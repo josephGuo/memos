@@ -4,21 +4,13 @@
     "github-repository": "GitHub Repo",
     "official-website": "Ametlik veebisait",
     "api-docs": "API Dokumendid",
-    "api-docs-note": "REST ja gRPC viide",
-    "build": "Ehitus",
     "demo": "Demo",
     "description": "Memos on avatud lähtekoodiga märkmerakendus, mida saad majutada oma serveris. See koondab su igapäevased mõtted isiklikule ajajoonele. Andmed jäävad sulle ja sa ise otsustad, mida hoida enda teada ja mida jagada.",
-    "distribution": "Levitamine",
-    "documents-note": "Juurutamine, seadistamine ja kasutamine Memos",
-    "github-repository-note": "Lähtekood, probleemid ja versioonid",
-    "official-website-note": "Projekti avaleht",
     "powered-by": "Põhineb Memosel",
     "project": "Projekt",
     "project-links": "Projekti lingid",
     "sponsor": "Toeta Memost",
-    "sponsor-note": "Toeta projekti GitHubis",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "Sisselogimist ei õnnestunud lõpetada",
@@ -433,11 +425,23 @@
     "keep-on-device": "Võrguühenduseta lugemine",
     "keep-on-device-description": "Hoiab avatud Memo selles seadmes, et saaksid neid lugeda ilma ühenduseta. Väljalülitamisel see koopia kustutatakse.",
     "needs-https": "Vajab HTTPS-i",
+    "draft-incomplete": "Osa mustandist võib kaduma minna. Salvesta see enne lehelt lahkumist.",
     "draft-changed": "Seda Memo on pärast mustandi alustamist muudetud.",
     "keep-draft": "Säilita minu mustand",
     "use-current": "Kasuta praegust Memo"
   },
   "memo": {
+    "batch": {
+      "select": "Vali",
+      "selected": "Valitud: {{count}}",
+      "select-loaded": "Vali kõik laaditud",
+      "clear": "Tühista valik",
+      "delete": "Kas kustutada valitud Memos ({{count}})?",
+      "delete-description": "Samuti eemaldatakse nende manused, lingid ja viited. Seda ei saa tagasi võtta.",
+      "deleted": "Kustutatud",
+      "failed": "Ebaõnnestus: {{count}}",
+      "undo": "Võta tagasi"
+    },
     "no-memos-yet": "Memo veel pole",
     "no-matching-memos": "Vastavaid Memo pole",
     "clear-filters": "Tühjenda filtrid",
@@ -1488,7 +1492,6 @@
     "start": "Alusta kirjutamist",
     "page-of": "Leht {{current}} / {{total}}",
     "reopen": "Tervitusjuhend",
-    "reopen-note": "Neli kuva, mida uus konto esimesena näeb.",
     "sample": {
       "today": "Täna, 10:42",
       "today-early": "Täna, 9:18",

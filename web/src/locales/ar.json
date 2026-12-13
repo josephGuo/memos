@@ -4,21 +4,13 @@
     "github-repository": "مستودع GitHub",
     "official-website": "الموقع الرسمي",
     "api-docs": "وثائق API",
-    "api-docs-note": "مرجع REST و gRPC",
-    "build": "البناء",
     "demo": "العرض التوضيحي",
     "description": "Memos تطبيق مفتوح المصدر لتدوين الملاحظات تستضيفه على خادمك. يجمع أفكارك اليومية في خط زمني شخصي. تظل بياناتك ملكًا لك، وأنت تقرر ما تحتفظ به لنفسك وما تشاركه.",
-    "distribution": "التوزيع",
-    "documents-note": "نشر وتكوين واستخدام Memos",
-    "github-repository-note": "المصدر والمشاكل والإصدارات",
-    "official-website-note": "الصفحة الرئيسية للمشروع",
     "powered-by": "مدعوم من Memos",
     "project": "المشروع",
     "project-links": "روابط المشروع",
     "sponsor": "ادعم Memos",
-    "sponsor-note": "ادعم المشروع على GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "تعذّر إكمال تسجيل الدخول",
@@ -357,6 +349,17 @@
     "empty-comment": "تعليق فارغ"
   },
   "memo": {
+    "batch": {
+      "select": "تحديد",
+      "selected": "المحدّد: {{count}}",
+      "select-loaded": "تحديد كل ما تم تحميله",
+      "clear": "إلغاء التحديد",
+      "delete": "حذف الـ Memos المحددة ({{count}})؟",
+      "delete-description": "سيؤدي هذا أيضًا إلى إزالة مرفقاتها وروابطها ومراجعها. لا يمكن التراجع عن هذا الإجراء.",
+      "deleted": "تم الحذف",
+      "failed": "عدد العمليات الفاشلة: {{count}}",
+      "undo": "تراجع"
+    },
     "no-memos-yet": "لا توجد Memo بعد",
     "no-matching-memos": "لا توجد Memo مطابقة",
     "clear-filters": "مسح عوامل التصفية",
@@ -1297,6 +1300,7 @@
     "keep-on-device": "القراءة دون اتصال",
     "keep-on-device-description": "يحتفظ ب Memo التي تفتحها على هذا الجهاز لتتمكن من قراءتها دون اتصال. إيقاف هذا الخيار يحذف تلك النسخة.",
     "needs-https": "يتطلب HTTPS",
+    "draft-incomplete": "قد لا تُستعاد المسودة بالكامل. احفظها قبل مغادرة الصفحة.",
     "draft-changed": "تغيّرت هذه Memo منذ أن بدأت هذه المسودة.",
     "keep-draft": "احتفظ بمسودتي",
     "use-current": "استخدم Memo الحالية"
@@ -1504,7 +1508,6 @@
     "start": "ابدأ الكتابة",
     "page-of": "الصفحة {{current}} من {{total}}",
     "reopen": "دليل الترحيب",
-    "reopen-note": "الشاشات الأربع التي يراها الحساب الجديد أولًا.",
     "sample": {
       "today": "اليوم، 10:42",
       "today-early": "اليوم، 9:18",

@@ -4,21 +4,13 @@
     "github-repository": "Kho GitHub",
     "official-website": "Trang web chính thức",
     "api-docs": "API Tài liệu",
-    "api-docs-note": "Tài liệu tham khảo REST và gRPC",
-    "build": "Xây dựng",
     "demo": "Bản demo",
     "description": "Memos là ứng dụng ghi chú mã nguồn mở mà bạn có thể chạy trên máy chủ riêng. Ứng dụng tập hợp những suy nghĩ hằng ngày của bạn trên dòng thời gian cá nhân. Dữ liệu vẫn thuộc về bạn và bạn quyết định điều gì cần giữ riêng tư, điều gì muốn chia sẻ.",
-    "distribution": "Phân phối",
-    "documents-note": "Triển khai, cấu hình và sử dụng Memos",
-    "github-repository-note": "Mã nguồn, sự cố và bản phát hành",
-    "official-website-note": "Trang chủ dự án",
     "powered-by": "Được cung cấp bởi Memos",
     "project": "Dự án",
     "project-links": "Liên kết dự án",
     "sponsor": "Tài trợ Memos",
-    "sponsor-note": "Ủng hộ dự án trên GitHub",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "callback-failed-title": "Không thể hoàn tất đăng nhập",
@@ -357,6 +349,17 @@
     "empty-comment": "Bình luận trống"
   },
   "memo": {
+    "batch": {
+      "select": "Chọn",
+      "selected": "Đã chọn {{count}}",
+      "select-loaded": "Chọn tất cả mục đã tải",
+      "clear": "Bỏ chọn tất cả",
+      "delete": "Xóa các Memo đã chọn ({{count}})?",
+      "delete-description": "Các tệp đính kèm, liên kết và tham chiếu cũng sẽ bị xóa. Không thể hoàn tác thao tác này.",
+      "deleted": "Đã xóa",
+      "failed": "Thất bại: {{count}}",
+      "undo": "Hoàn tác"
+    },
     "no-memos-yet": "Chưa có Memo nào",
     "no-matching-memos": "Không có Memo phù hợp",
     "clear-filters": "Xóa bộ lọc",
@@ -1285,6 +1288,7 @@
     "keep-on-device": "Đọc ngoại tuyến",
     "keep-on-device-description": "Giữ các Memo bạn mở trên thiết bị này để bạn có thể đọc khi không có kết nối. Tắt tùy chọn này sẽ xóa bản sao đó.",
     "needs-https": "Cần HTTPS",
+    "draft-incomplete": "Một phần bản nháp có thể bị mất. Hãy lưu trước khi rời khỏi trang này.",
     "draft-changed": "Memo này đã thay đổi kể từ khi bạn bắt đầu bản nháp này.",
     "keep-draft": "Giữ bản nháp của tôi",
     "use-current": "Dùng Memo hiện tại"
@@ -1488,7 +1492,6 @@
     "start": "Bắt đầu viết",
     "page-of": "Trang {{current}} / {{total}}",
     "reopen": "Hướng dẫn chào mừng",
-    "reopen-note": "Bốn màn hình mà một tài khoản mới nhìn thấy đầu tiên.",
     "sample": {
       "today": "Hôm nay, 10:42",
       "today-early": "Hôm nay, 9:18",

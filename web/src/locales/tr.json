@@ -24,24 +24,16 @@
   },
   "about": {
     "api-docs": "API Belgeleri",
-    "api-docs-note": "REST ve gRPC başvuru kılavuzu",
-    "build": "Derleme",
     "demo": "Demo",
     "description": "Memos, kendi sunucunda çalıştırabileceğin açık kaynaklı bir not alma uygulamasıdır. Günlük düşüncelerini kişisel bir zaman çizelgesinde bir araya getirir. Verilerin sana aittir. Neleri gizli tutacağına ve neleri paylaşacağına sen karar verirsin.",
-    "distribution": "Dağıtım",
     "documents": "Belgeler",
-    "documents-note": "Memos'u kur, yapılandır ve kullan",
     "github-repository": "GitHub Deposu",
-    "github-repository-note": "Kaynak kod, sorunlar ve sürümler",
     "official-website": "Resmî Web Sitesi",
-    "official-website-note": "Projenin ana sayfası",
     "powered-by": "Memos altyapısıyla",
     "project": "Proje",
     "project-links": "Proje bağlantıları",
     "sponsor": "Memos'a Destek Ol",
-    "sponsor-note": "Projeyi GitHub üzerinden destekle",
-    "web-clipper": "Memos Web Clipper",
-    "web-clipper-platforms": "Chrome + Firefox"
+    "web-clipper": "Memos Web Clipper"
   },
   "auth": {
     "admin-sign-in": "Yönetici girişi",
@@ -426,11 +418,23 @@
     "keep-on-device": "Çevrimdışı okuma",
     "keep-on-device-description": "Açtığınız Memo’lar bu cihazda saklar; böylece bağlantı olmadan okuyabilirsiniz. Bunu kapatmak o kopyayı siler.",
     "needs-https": "HTTPS gerektirir",
+    "draft-incomplete": "Taslağın bir kısmı kaybolabilir. Sayfadan ayrılmadan önce kaydedin.",
     "draft-changed": "Bu taslağa başladığınızdan beri bu Memo değişti.",
     "keep-draft": "Taslağımı sakla",
     "use-current": "Güncel Memo kullan"
   },
   "memo": {
+    "batch": {
+      "select": "Seç",
+      "selected": "{{count}} seçildi",
+      "select-loaded": "Yüklenenlerin tümünü seç",
+      "clear": "Seçimi temizle",
+      "delete": "Seçili Memo’lar silinsin mi ({{count}})?",
+      "delete-description": "Ekleri, bağlantıları ve referansları da kaldırılır. Bu işlem geri alınamaz.",
+      "deleted": "Silindi",
+      "failed": "Başarısız: {{count}}",
+      "undo": "Geri al"
+    },
     "no-memos-yet": "Henüz Memo’lar yok",
     "no-matching-memos": "Eşleşen Memo’lar yok",
     "clear-filters": "Filtreleri temizle",
@@ -1488,7 +1492,6 @@
     "start": "Yazmaya başla",
     "page-of": "{{current}} / {{total}}",
     "reopen": "Başlangıç rehberi",
-    "reopen-note": "Yeni bir hesabın ilk açılışta gördüğü dört ekran.",
     "sample": {
       "today": "Bugün, 10:42",
       "today-early": "Bugün, 09:18",
