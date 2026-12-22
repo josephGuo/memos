@@ -3,7 +3,6 @@ import ClampedSection from "@/components/ClampedSection";
 import { MemoEditor } from "@/components/MemoEditor/MemoEditor";
 import { AttachmentGallery, MemoMetadataRows } from "@/components/MemoMetadata";
 import { separateAttachments } from "@/components/MemoMetadata/Attachment/attachmentHelpers";
-import { isReferenceRelation } from "@/components/MemoMetadata/Relation/relationHelpers";
 import { filterInlineManagedAttachments } from "@/utils/managed-attachment";
 import { isCreatorOrInstanceAdmin } from "@/utils/user";
 import { MemoReactionListView } from "../../MemoReactionListView";
@@ -14,21 +13,32 @@ import { CreatorDisplay } from "./MemoHeader";
 import SpoilerOverlay from "./SpoilerOverlay";
 import "./MemoBody.css";
 
-const MemoBody: React.FC<MemoBodyProps> = ({ compact, showCreator }) => {
-  const {
-    memo,
-    creator,
-    currentUser,
-    parentPage,
-    blur,
-    readonly,
-    isArchived,
-    isEditing,
-    openEditor,
-    closeEditor,
-    onEditorFocusModeChange,
-    openPreview,
-  } = useMemoViewContext();
+const MemoBody: React.FC<MemoBodyProps> = ({ compact, showCreator, editorOpen }) => {
+  const { memo, creator, isEditing, closeEditor, onEditorFocusModeChange } = useMemoViewContext();
+
+  return (
+    <>
+      {!isEditing && <ReadingBody compact={compact} />}
+      {editorOpen && (
+        <div data-slot="memo-body" className="w-full empty:hidden">
+          <MemoEditor
+            mode="edit"
+            name={memo.name}
+            frameless
+            timestampLead={showCreator && creator ? <CreatorDisplay creator={creator} /> : undefined}
+            autoFocus
+            onConfirm={closeEditor}
+            onCancel={closeEditor}
+            onFocusModeChange={onEditorFocusModeChange}
+          />
+        </div>
+      )}
+    </>
+  );
+};
+
+const ReadingBody = ({ compact }: { compact?: boolean }) => {
+  const { memo, currentUser, parentPage, blur, readonly, isArchived, openEditor, openPreview } = useMemoViewContext();
 
   // An archived memo is read-only until it is restored, even for its creator or an instance admin.
   const bodyReadonly = readonly || isArchived;
@@ -39,7 +49,6 @@ const MemoBody: React.FC<MemoBodyProps> = ({ compact, showCreator }) => {
     openPreview,
   });
 
-  const referencedMemos = memo.relations.filter(isReferenceRelation);
   const hasText = memo.content.trim() !== "";
   // Memoized so AttachmentListView's own useMemo chain keeps its cache across body renders.
   const attachmentOnlyItems = useMemo(
@@ -48,29 +57,8 @@ const MemoBody: React.FC<MemoBodyProps> = ({ compact, showCreator }) => {
   );
   const { visual, audio, docs } = useMemo(() => separateAttachments(attachmentOnlyItems), [attachmentOnlyItems]);
 
-  // Editing takes the body's place inside the card's own frame: the session brings its
-  // attachments, metadata and toolbar, so the read-only rows and reactions step aside.
-  // Its timestamp row stands in for the header, leading with the creator when the
-  // header would have shown one.
-  if (isEditing) {
-    return (
-      <div data-slot="memo-body" className="w-full">
-        <MemoEditor
-          mode="edit"
-          name={memo.name}
-          frameless
-          timestampLead={showCreator && creator ? <CreatorDisplay creator={creator} /> : undefined}
-          autoFocus
-          onConfirm={closeEditor}
-          onCancel={closeEditor}
-          onFocusModeChange={onEditorFocusModeChange}
-        />
-      </div>
-    );
-  }
-
   return (
-    <div className="w-full flex flex-col justify-start items-start gap-2">
+    <div data-slot="memo-stack" className="w-full flex flex-col items-start gap-2">
       <div data-slot="memo-body" inert={blur.hidden} className="w-full flex flex-col justify-start items-start gap-2">
         {/* Compact bounds the whole body — attachments included — behind one Show more.
               Reactions stay outside so they never hide under the fade. */}
@@ -93,7 +81,7 @@ const MemoBody: React.FC<MemoBodyProps> = ({ compact, showCreator }) => {
           <MemoMetadataRows
             audio={audio}
             docs={docs}
-            relations={referencedMemos}
+            relations={memo.relations}
             currentMemoName={memo.name}
             parentPage={parentPage}
             location={memo.location}
@@ -102,7 +90,7 @@ const MemoBody: React.FC<MemoBodyProps> = ({ compact, showCreator }) => {
         </ClampedSection>
       </div>
 
-      <MemoReactionListView memo={memo} reactions={memo.reactions} />
+      {memo.reactions.length > 0 && <MemoReactionListView memo={memo} />}
     </div>
   );
 };
